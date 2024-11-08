@@ -83,7 +83,6 @@ All endpoints for this API are prefixed with `/categories/`.
     {
         "postId": 1,
         "categoryId": 1,
-        // Additional fields based on your PostsCategories model...
     },
     {
         // Additional category objects...
