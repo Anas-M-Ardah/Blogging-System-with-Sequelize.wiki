@@ -1,4 +1,3 @@
-```markdown
 # Blogging System with Sequelize
 
 ## Overview
@@ -114,5 +113,4 @@ Your app will be running on [http://localhost:3000](http://localhost:3000).
 
 ## Database ERD
 
-![Database ERD](ERD.jpg)
-```
+![Database ERD](https://ibb.co/n1BgPhB)
