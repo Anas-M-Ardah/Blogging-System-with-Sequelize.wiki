@@ -2,17 +2,20 @@
 
 This document outlines the API endpoints for managing blog posts in the Blogging System. Each endpoint includes example requests and responses.
 
+## Base URL
+All endpoints for this API are prefixed with `/posts/`.
+
 ## API Endpoints
 
 ### 1. Create Posts Table
-- **Endpoint**: `GET /createPostsTable`
+- **Endpoint**: `GET /posts/createPostsTable`
 - **Description**: Creates the posts table in the database.
 
 **Example Request**:
 ```json
 {
     "method": "GET",
-    "url": "/createPostsTable"
+    "url": "/posts/createPostsTable"
 }
 ```
 
@@ -26,14 +29,14 @@ This document outlines the API endpoints for managing blog posts in the Blogging
 ---
 
 ### 2. Create a New Post
-- **Endpoint**: `POST /createPost`
+- **Endpoint**: `POST /posts/createPost`
 - **Description**: Creates a new blog post.
 
 **Example Request**:
 ```json
 {
     "method": "POST",
-    "url": "/createPost",
+    "url": "/posts/createPost",
     "body": {
         "title": "My First Post",
         "content": "This is the content of my first post.",
@@ -57,14 +60,14 @@ This document outlines the API endpoints for managing blog posts in the Blogging
 ---
 
 ### 3. Get All Posts
-- **Endpoint**: `GET /getAllPosts`
+- **Endpoint**: `GET /posts/getAllPosts`
 - **Description**: Retrieves all blog posts with associated users, categories, and comments.
 
 **Example Request**:
 ```json
 {
     "method": "GET",
-    "url": "/getAllPosts"
+    "url": "/posts/getAllPosts"
 }
 ```
 
@@ -92,14 +95,14 @@ This document outlines the API endpoints for managing blog posts in the Blogging
 ---
 
 ### 4. Get a Post by ID
-- **Endpoint**: `GET /getPostById/:id`
+- **Endpoint**: `GET /posts/getPostById/:id`
 - **Description**: Retrieves a specific post by its ID.
 
 **Example Request**:
 ```json
 {
     "method": "GET",
-    "url": "/getPostById/1"
+    "url": "/posts/getPostById/1"
 }
 ```
 
@@ -125,14 +128,14 @@ This document outlines the API endpoints for managing blog posts in the Blogging
 ---
 
 ### 5. Update a Post by ID
-- **Endpoint**: `PUT /updatePost/:id`
+- **Endpoint**: `PUT /posts/updatePost/:id`
 - **Description**: Updates an existing post by its ID.
 
 **Example Request**:
 ```json
 {
     "method": "PUT",
-    "url": "/updatePost/1",
+    "url": "/posts/updatePost/1",
     "body": {
         "title": "Updated Post Title",
         "content": "This is the updated content of the post."
@@ -155,14 +158,14 @@ This document outlines the API endpoints for managing blog posts in the Blogging
 ---
 
 ### 6. Delete a Post by ID
-- **Endpoint**: `DELETE /deletePost/:id`
+- **Endpoint**: `DELETE /posts/deletePost/:id`
 - **Description**: Deletes a specific post by its ID.
 
 **Example Request**:
 ```json
 {
     "method": "DELETE",
-    "url": "/deletePost/1"
+    "url": "/posts/deletePost/1"
 }
 ```
 
