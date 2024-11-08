@@ -113,4 +113,4 @@ Your app will be running on [http://localhost:3000](http://localhost:3000).
 
 ## Database ERD
 
-![Database ERD](https://ibb.co/n1BgPhB)
+![Database ERD](https://i.ibb.co/HPCFhmC/ERD.jpg)
